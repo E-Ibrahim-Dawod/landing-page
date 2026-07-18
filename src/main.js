@@ -79,7 +79,7 @@ document.querySelector("#app").innerHTML = `
                     <img 
                     src="${laptopImg}"
                     alt="Dashboard Preview"
-                    class="w-full max-w-lg rounded-2xl shadow-xl transition-all duration-300 hover:-translate-y-2"
+                    class="w-full max-w-lg rounded-2xl shadow-2xl transition-all duration-400 hover:-translate-y-2"
                     >
 
                 </div>
@@ -89,5 +89,80 @@ document.querySelector("#app").innerHTML = `
 
     </section>
 
-    </main>
+    <section class="py-24">
+
+        <div class="mx-auto max-w-2xl text-center">
+
+            <span class="text-xl font-bold uppercase tracking-[0.25em] text-blue-600">features</span>
+
+            <h2 class="text-3xl lg:text-5xl font-bold mt-4v leading-tight">
+            Everything you need to build modern landing pages
+            </h2>
+
+            <p class="text-lg text-slate-600 leading-8 mt-6 max-w-2xl">
+            Build faster with reusable components and responsive design.
+            </p>
+
+        </div>
+
+        <div class="mx-auto max-w-7xl mt-16 grid gap-6 lg:grid-cols-3">
+        <article class="bg-white rounded-2xl p-8 border  transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
+
+            <span class="w-12 h-12 inline-flex items-center justify-center rounded-full bg-blue-200 ">
+                <svg class="w-6 h-6 text-blue-700" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>
+                </svg>
+            </span>
+
+            <h3 class="text-xl font-semibold mt-6">
+                Lightning Fast
+            </h3>
+
+            <p class=" mt-2 font-normal text-base  text-slate-600 leading-7">
+                Build and launch pages in minutes with an optimized workflow and clean code.
+            </p>
+
+
+        </article>
+
+            <article class="bg-white rounded-2xl p-8 border  transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
+
+            <span class="w-12 h-12 inline-flex items-center justify-center rounded-full bg-blue-200 ">
+                <svg class="w-6 h-6v text-blue-700" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"/><path d="M10 19v-3.96 3.15"/><path d="M7 19h5"/><rect width="6" height="10" x="16" y="12" rx="2"/>
+                </svg>
+            </span>
+
+            <h3 class="text-xl font-semibold mt-6">
+                Fully Responsive
+            </h3>
+
+            <p class=" mt-2 font-normal text-base  text-slate-600 leading-7">
+                Deliver a seamless experience across desktops, tablets, and mobile devices.
+            </p>
+
+
+        </article>
+
+            <article class="bg-white rounded-2xl p-8 border  transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
+
+            <span class="w-12 h-12 inline-flex items-center justify-center rounded-full bg-blue-200 ">
+                <svg class="w-6 h-6 text-blue-700" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"/><rect x="14" y="2" width="8" height="8" rx="1"/>
+                </svg>
+            </span>
+
+            <h3 class="text-xl font-semibold mt-6">
+                Reusable Components
+            </h3>
+
+            <p class=" mt-2 font-normal text-base  text-slate-600 leading-7">
+                Reuse clean, modular components to build faster and maintain projects with ease.
+            </p>
+
+
+        </article>
+
+        </div>
+
+    </section>
+
+</main>
 `;
